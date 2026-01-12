@@ -1,0 +1,12 @@
+# Backend Junk
+backend/venv/
+backend/__pycache__/
+backend/.env
+backend/*.db
+backend/*.pdf
+backend/*.png
+
+# Frontend Junk (HEAVY FILES)
+frontend/node_modules/
+frontend/dist/
+frontend/.env

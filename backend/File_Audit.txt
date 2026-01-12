@@ -1,0 +1,11 @@
+Summary of Current Directory Files:
+
+1. file1.txt - Text file containing notes.
+2. image1.png - PNG image file.
+3. document.pdf - PDF document.
+4. script.js - JavaScript file for web development.
+5. presentation.pptx - PowerPoint presentation file.
+
+Total Files: 5
+
+End of Summary.

@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-dotenv
+langchain-openai
+langchain-community
+pydantic
+requests
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+notion-client
+mcp
